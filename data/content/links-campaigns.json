@@ -1,1 +1,1 @@
-{"success":true,"campaigns":[],"upcoming":[{"id":"qa-placeholder","title":"POLARIS QA dummy; not a real announcement"}]}
+{"success":true,"campaigns":[{"id":"polaris_announcement_fbf3b4b5-05c2-4f60-9990-4fd0690341fb","title":"POLARIS QA UI dummy","start_at_ms":1796010878130,"end_at_ms":1796011779130,"tracking_id":"polaris_announcement_fbf3b4b5-05c2-4f60-9990-4fd0690341fb","image_url":"","links":[],"priority":true}],"upcoming":[{"id":"qa-placeholder","title":"POLARIS QA dummy; not a real announcement"}]}
