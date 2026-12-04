@@ -77,6 +77,13 @@ jobs:
             jq -e '.success == true' "$file" > /dev/null
           done
 
+      # Overlay the NAS-owned weekly fields after fetching the legacy cache.
+      - name: Keep the POLARIS recommendations
+        run: |
+          if [ -f data/content/polaris-weekly.json ]; then
+            python3 scripts/polaris_weekly_overlay.py data/content/nsfw.json data/content/polaris-weekly.json
+          fi
+
       - name: Validate Content DB JSON
         run: |
           jq -e '
