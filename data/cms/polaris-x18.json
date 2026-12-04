@@ -74,27 +74,31 @@
       "announcement_group_subtitle": "本編だけの合計100本 大放出中💕3つのサイトでほぼかぶりなし♡"
     },
     {
-      "id": "BF_MY02_gacha_2026",
       "title": "MYFANS限定本編ガチャ 第2弾",
-      "image_url": "/images/BF_myfans02-d645788aa76e.jpg",
+      "start_at_ms": 1796385600000,
+      "end_at_ms": 1797001140000,
+      "id": "polaris_announcement_27b285b0-cb3b-4a8e-baa4-240d400182d6_card",
+      "tracking_id": "polaris_announcement_27b285b0-cb3b-4a8e-baa4-240d400182d6",
+      "image_url": "https://noanoshita.com/images/BF_myfans02-d645788aa76e.jpg",
       "links": [
         {
           "text": "MYFANSで見る",
           "url": "https://mfco.link/iDNW2L0Q"
         }
       ],
-      "start_at_ms": 1796385600000,
-      "end_at_ms": 1797001140000,
-      "tracking_id": "BF_MY02_gacha_2026"
+      "announcement_group_id": "local_7bdb169c-94d9-4d7b-93f1-02f6b41a3f1c",
+      "announcement_group_title": "BLACK FRIDAYセール 第2弾"
     },
     {
-      "id": "BF_FA02_gacha_2026",
       "title": "FANTIA限定本編ガチャ 第2弾",
-      "image_url": "/images/BF_fantia02-10d14dfae6d3.jpg",
-      "links": [],
       "start_at_ms": 1796385600000,
       "end_at_ms": 1797001140000,
-      "tracking_id": "BF_FA02_gacha_2026"
+      "id": "polaris_announcement_bfd5273a-9045-4d5c-bcec-d39deeed4ddd_card",
+      "tracking_id": "polaris_announcement_bfd5273a-9045-4d5c-bcec-d39deeed4ddd",
+      "image_url": "https://noanoshita.com/images/BF_fantia02-10d14dfae6d3.jpg",
+      "links": [],
+      "announcement_group_id": "local_7bdb169c-94d9-4d7b-93f1-02f6b41a3f1c",
+      "announcement_group_title": "BLACK FRIDAYセール 第2弾"
     }
   ],
   "meta": {
@@ -340,16 +344,16 @@
   "success": true,
   "upcoming": [
     {
-      "id": "BF_MY02_gacha_2026",
       "title": "MYFANS限定本編ガチャ 第2弾",
       "start_at_ms": 1796385600000,
-      "end_at_ms": 1797001140000
+      "end_at_ms": 1797001140000,
+      "id": "polaris_announcement_27b285b0-cb3b-4a8e-baa4-240d400182d6"
     },
     {
-      "id": "BF_FA02_gacha_2026",
       "title": "FANTIA限定本編ガチャ 第2弾",
       "start_at_ms": 1796385600000,
-      "end_at_ms": 1797001140000
+      "end_at_ms": 1797001140000,
+      "id": "polaris_announcement_bfd5273a-9045-4d5c-bcec-d39deeed4ddd"
     }
   ]
 }
