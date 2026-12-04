@@ -27,27 +27,8 @@ jobs:
       # ==========================================
       - name: Fetch CMS JSON
         run: |
+          # POLARIS NAS owns Facebook, Instagram, TikTok, X and YouTube entry pages.
           BASE_URL="https://script.google.com/macros/s/AKfycbyyhzKs--PsnAylt-bAgGeTOpMV14CrvJieNXsaIBYSDUrlWl0PXmhm_FvhrYKf65QqRw/exec"
-
-          curl -L --fail --silent \
-            "$BASE_URL?page_id=facebook" \
-            -o data/cms/facebook.json
-
-          curl -L --fail --silent \
-            "$BASE_URL?page_id=instagram" \
-            -o data/cms/instagram.json
-
-          curl -L --fail --silent \
-            "$BASE_URL?page_id=tiktok" \
-            -o data/cms/tiktok.json
-
-          curl -L --fail --silent \
-            "$BASE_URL?page_id=x" \
-            -o data/cms/x.json
-
-          curl -L --fail --silent \
-            "$BASE_URL?page_id=youtube" \
-            -o data/cms/youtube.json
 
           curl -L --fail --silent \
             "$BASE_URL?page_id=pornhub" \
