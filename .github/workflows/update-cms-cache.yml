@@ -41,13 +41,27 @@ jobs:
       # ==========================================
       # 作品DB
       # ==========================================
-      - name: Fetch Content DB JSON
-        run: |
-          CONTENT_URL="https://script.google.com/macros/s/AKfycbxT_J40PjHDRD-sGVGrM3zPA8Loj7XV9yDV988lkMB7rXVQ7Epka8ZK8aOdYI5NriY1/exec"
 
-          curl -L --fail --silent \
-            "$CONTENT_URL" \
-            -o data/content/nsfw.json
+      - name: Preserve NAS work catalogue
+        run: |
+          # POLARIS NAS owns the work catalogue.
+          # Legacy draw is a temporary fallback until the first NAS draw commits.
+          if [ ! -f data/content/polaris-weekly.json ]; then
+            tmp="$(mktemp)"
+            trap 'rm -f "$tmp" "$tmp.merge"' EXIT
+            CONTENT_URL="https://script.google.com/macros/s/AKfycbxT_J40PjHDRD-sGVGrM3zPA8Loj7XV9yDV988lkMB7rXVQ7Epka8ZK8aOdYI5NriY1/exec"
+            curl -L --fail --silent "$CONTENT_URL" -o "$tmp"
+            jq -e --slurpfile legacy "$tmp" '
+              if ($legacy | length) != 1 then error("Invalid draw source") else . end |
+              if (($legacy[0].weekly_picks | type) == "object") and
+                 (($legacy[0].en_weekly_picks | type) == "object") and
+                 (($legacy[0].recommendation_candidates | type) == "array") and
+                 (($legacy[0].en_recommendation_candidates | type) == "array")
+              then . + ($legacy[0] | {weekly_picks, en_weekly_picks, recommendation_candidates, en_recommendation_candidates})
+              else error("Invalid legacy draw") end
+            ' data/content/nsfw.json > "$tmp.merge"
+            mv "$tmp.merge" data/content/nsfw.json
+          fi
 
       # ==========================================
       # JSON検証
